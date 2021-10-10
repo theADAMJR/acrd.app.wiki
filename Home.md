@@ -1,3 +1,1 @@
-Welcome to the app wiki!
-
-testing123
+View the docs here: [https://docs.accord.app](https://docs.accord.app).
